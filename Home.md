@@ -7,3 +7,8 @@ XPOverhaul is a plugin for Minecraft Spigot servers designed to extend the funct
 * Convert old glass bottles into Bottles 'O Enchanting with an enchanting table
 * Lightweight and easy to use
 * Support for offline players
+
+#### TODO
+* MySQL integration
+* Transfer XP
+* Grant
