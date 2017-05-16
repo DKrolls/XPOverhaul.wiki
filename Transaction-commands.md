@@ -4,7 +4,7 @@ On this page and others, command parameters are specified using square brackets 
 
 ### What does this (L) mean?
 It stands for levels and is completely optional. See [here](https://github.com/DKrolls/XPOverhaul/wiki/FAQ#q-what-does-the-l-mean-at-the-end-of-some-commands) for more details.
-***
+
 ### /xpdeposit \[amount\](L)
 /xpdeposit will deposit a certain number of raw XP points (or alternatively levels) to one's personal XPOverhaul account. Alternatively, a player can perform /xpd all to deposit all their currently-held XP. This stored experience can later be withdrawn using /xpwithdraw. A convenient alias for /xpdeposit is /xpd.
 
