@@ -1,6 +1,5 @@
-![XPO](http://imgur.com/2bbEUHm)
+![XPO](http://i.imgur.com/2bbEUHm.png)
 ## Welcome to the XPOverhaul wiki!
-### XPOverhaul
 XPOverhaul is a plugin for Minecraft Spigot servers designed to extend the functionality and purpose of enchanting without overwhelming the presence vanilla enchanting. It includes a special vault for players to store experience that will persist after death as well as the ability to create Bottles O' Enchanting through the vanilla enchanting table.
 
 #### Features
