@@ -4,6 +4,9 @@ Please read through this document before asking questions about the plugin.
 ### Q: I have the XP, bottle and lapis. Why can I not create a Bottle O' Enchanting?
 A: The enchantment requires an _empty_ glass bottle. If you still can't enchant, check that you have the permission XPO.bottle and that "allow-bottle-enchanting" is true in the plugin config.yml.
 
+### Q: What does the (L) mean at the end of some commands?
+A: The 'L' stands for "levels." Should the user wish to deposit/withdraw a certain number of levels rather than raw XP points, they can suffix the \[amount\] parameter with an 'L' to denote levels ie: /xpw 30L. The L is case-insensitive and is not preceded by a space.
+
 ### Q: How do I deduct XP from a player's account?
 A: The /xpmodify command works with negative values as well. /xpm Player -50 will deduct 50 XP points from Player's account.
 
