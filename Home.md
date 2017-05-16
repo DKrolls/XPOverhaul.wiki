@@ -4,6 +4,7 @@ XPOverhaul is a plugin for Minecraft Spigot servers designed to extend the funct
 
 #### Features
 * Deposit either raw XP points or XP levels into a personal vault for later use
+* Transfer XP between accounts
 * Convert old glass bottles into Bottles 'O Enchanting with an enchanting table
 * Lightweight and easy to use
 * Support for offline players
