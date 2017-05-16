@@ -1,4 +1,3 @@
-## Administrator commands
 These commands are for administrator use in configuring certain aspects of the plugin and server. All require specific permissions described on the permissions page in this wiki.
 
 ### /xpmodify \[account\] \[amount\](L)
