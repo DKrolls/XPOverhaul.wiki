@@ -1,4 +1,3 @@
-## Permissions reference
 This is a quick reference of permissions. See [Transaction commands](https://github.com/DKrolls/XPOverhaul/wiki/Transaction-commands) or [Administrator commands](https://github.com/DKrolls/XPOverhaul/wiki/Administrator-commands) for more detailed documentation.
 ### Player commands
 
