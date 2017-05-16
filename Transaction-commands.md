@@ -21,4 +21,6 @@ On this page and others, command parameters are specified using square brackets 
 ![xpsend](http://i.imgur.com/P6KkuuJ.png)
 
 ### /xptop
-/xptop will display the top XP balances achieved by players on the server, ranked from greatest to least as of the last time the plugin configuration files were loaded. The number of accounts to show is configurable by server administrators in the plugin's config.yml file. 
+/xptop will display the top XP balances achieved by players on the server, ranked from greatest to least as of the last time the plugin configuration files were loaded. The number of accounts to show is configurable by server administrators in the plugin's config.yml file.
+
+![xptop](http://i.imgur.com/V7LxBlD.png)
