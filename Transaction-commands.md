@@ -1,4 +1,3 @@
-## Transaction commands
 Nothing sucks more than earning over 30 levels of experience and then dying before having a chance to enchant it. One of the main ideas behind XPOverhaul is the ability to store experience such that it will persist after player death, completely eliminating the possibility of one losing their hard-earned XP. Transaction commands allow players to deposit, withdraw XP from a personal account as well as transfer it from one account to another.
 ### About command parameters
 On this page and others, command parameters are specified using square brackets '\[ \]' and parentheses '( )'. Square brackets denote required fields and parentheses denote optional fields. For example, the \[amount\] field of /xpdeposit is required while the (L) is not.
