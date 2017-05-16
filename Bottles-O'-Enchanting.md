@@ -1,4 +1,3 @@
-## Bottles O' Enchanting
 There has never been a good way of obtaining Bottles O' Enchanting in Minecraft. Before 1.3, they were unobtainable aside from creative mode. Now, Cleric villagers maintain a stranglehold on supply and charge outrageous prices, making them nearly impossible to come by. What if there was a better way?
 
 XPOverhaul revamps the enchanting game mechanic, allowing players to obtain Bottles O' Enchanting without access to a villager or creative mode. All that is needed is some _empty_ glass bottles, lapis lazuli, an enchanting table, and experience.
