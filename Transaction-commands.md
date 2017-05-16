@@ -19,3 +19,6 @@ On this page and others, command parameters are specified using square brackets 
 /xpsend will send a certain number of raw XP points (or alternatively levels) from a source account to a destination account. Running /xpsend with only the destination argument will use the sender's XP balance as the source account. Only players with special permission are able to specify an alternative source account. Including an upper- or lower-case 'L' immediately following the value in the \[amount\] field will allow players to send a specific number of levels (relative to their current experience level).For example, the command /xps Smileyguy19131 500 will send 500 XP points from the sender's account to Smileyguy19131. /xps Smileyguy19131 OtherAccount 1000 will send 1000 XP points from Smileyguy19131's account to OtherAccount's balance. Using this command will alert the source and destination accounts of the transaction if successful. This stored experience can be accessed using /xpwithdraw. A convenient alias for /xpsend is /xps.
 
 ![xpsend](http://i.imgur.com/P6KkuuJ.png)
+
+### /xptop
+/xptop will display the top XP balances achieved by players on the server, ranked from greatest to least as of the last time the plugin configuration files were loaded. The number of accounts to show is configurable by server administrators in the plugin's config.yml file. 
