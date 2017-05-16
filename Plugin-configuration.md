@@ -1,5 +1,3 @@
-## Plugin configuration
-
 Editing the plugin.yml can allow server administrators complete control over aspects of the XPOverhaul plugin. Below is a list of fields, types and descriptions.
 
 | Field | Type | Descrpition |
