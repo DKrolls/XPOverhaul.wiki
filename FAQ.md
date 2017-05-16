@@ -1,4 +1,3 @@
-## FAQ
 Please read through this document before asking questions about the plugin.
 
 ### Q: I have the XP, bottle and lapis. Why can I not create a Bottle O' Enchanting?
