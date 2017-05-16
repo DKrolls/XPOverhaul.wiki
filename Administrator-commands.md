@@ -6,5 +6,7 @@ These commands are for administrator use in configuring certain aspects of the p
 
 ![xpmodify](http://i.imgur.com/QvYsZVT.png)
 ### /xpreload
-/xpreload will reload all XPOverhaul configuration files and update internal tables. /xpr will also update the /xptop listing to reflect all changes made since the last /xpreload. A convenient alias for /xpreload is /xpr.![xpreload](http://i.imgur.com/pIMX2zc.png)
+/xpreload will reload all XPOverhaul configuration files and update internal tables. /xpr will also update the /xptop listing to reflect all changes made since the last /xpreload. A convenient alias for /xpreload is /xpr.
+
+![xpreload](http://i.imgur.com/pIMX2zc.png)
    
