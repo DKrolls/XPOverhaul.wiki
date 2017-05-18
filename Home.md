@@ -15,5 +15,8 @@ XPOverhaul is a plugin for Minecraft Spigot servers designed to extend the funct
 * /xptop optimization
 * More config options
 
+#### [Liscence](https://www.gnu.org/licenses/gpl-3.0.en.html)
+
+
 #### Special thanks
 A very special thanks to [Nate Mortensen](https://gist.github.com/evilmidget38) for providing helper classes to manage UUID queries to Mojang and to [desht](https://github.com/desht) for a class to help with experience. All code has been used with permission.
