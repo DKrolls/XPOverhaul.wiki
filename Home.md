@@ -11,6 +11,7 @@ XPOverhaul is a plugin for Minecraft Spigot servers designed to extend the funct
 
 #### To do
 * MySQL/SQLite integration
+* Vault/Economy integration
 * /xptop optimization
 * More config options
 
