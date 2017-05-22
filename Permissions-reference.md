@@ -7,9 +7,9 @@ This is a quick reference of permissions. See [Transaction commands](https://git
 | /xpwithdraw \[amount\](L)    | XPO.transaction     | /xpw | Withdraws \[amount\] from the sender's personal account.
 | /xpbalance     | XPO.transaction     | /xpb | Displays the sender's balance. |
 | /xpbalance (account)    | XPO.transaction.other     | /xpb | Displays the (account)'s balance. |
+| /xptop | XPO.transaction.top | /xpt | Allows viewing top XP balances. |
 | /xpsend \[destination\] \[amount\](L) | XPO.send | /xps | Transfers \[amount\] XP from the sender's personal account to that of \[destination\]. |
 | /xpsend (source) \[destination\] \[amount\](L) | XPO.send.other | /xps | Transfers \[amount\] XP from the (source)'s personal account to that of \[destination\]. |
-| /xptop | XPO.transaction.top | /xpt | Allows viewing top XP balances. |
 
 ### Administrator commands
 | Administrator Command | Permission | Aliases | Description |
